@@ -1,0 +1,72 @@
+{
+  "scanners": {
+    "javascript": {
+      "enabled": true,
+      "rules": {
+        "no-console": "warn",
+        "no-debugger": "error",
+        "no-eval": "error",
+        "no-var": "warn",
+        "prefer-const": "warn",
+        "eqeqeq": "warn"
+      }
+    },
+    "python": {
+      "enabled": true,
+      "rules": {
+        "line-too-long": 120,
+        "max-line-length": 120,
+        "check-print-statements": true,
+        "check-bare-except": true
+      }
+    },
+    "java": {
+      "enabled": true,
+      "rules": {
+        "line-length": 120,
+        "check-system-out": true,
+        "check-empty-catch": true,
+        "check-magic-numbers": true
+      }
+    }
+  },
+  "security": {
+    "enabled": true,
+    "checks": {
+      "hardcoded-secrets": true,
+      "sql-injection": true,
+      "xss": true,
+      "path-traversal": true,
+      "command-injection": true,
+      "insecure-randomness": true,
+      "weak-crypto": true,
+      "insecure-deserialization": true,
+      "xxe": true,
+      "ssrf": true
+    }
+  },
+  "severity": {
+    "fail-on": ["critical", "high"],
+    "warn-on": ["medium"],
+    "info-on": ["low", "info"]
+  },
+  "exclusions": {
+    "files": [
+      "*.min.js",
+      "*.bundle.js",
+      "node_modules/**",
+      "dist/**",
+      "build/**",
+      "target/**",
+      "*.test.js",
+      "*.spec.js"
+    ],
+    "patterns": [
+      "test/**",
+      "tests/**",
+      "__tests__/**",
+      "*.test.*",
+      "*.spec.*"
+    ]
+  }
+}
